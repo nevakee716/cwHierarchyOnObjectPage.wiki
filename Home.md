@@ -37,7 +37,10 @@ Add the line to this file : \Evolve\Site\bin\webDesigner\custom\Marketplace\libs
 
 Ps : this line can also be add in your main.js, if you have multiple deployments
 
+## Multiple elements
 
+If an element has multiple parent, the specific will display the number of parents
+<img src="https://raw.githubusercontent.com/nevakee716/cwHierarchyOnObjectPage/master/screen/5.jpg" alt="Drawing" style="width: 95%;"/>
 
 
 
