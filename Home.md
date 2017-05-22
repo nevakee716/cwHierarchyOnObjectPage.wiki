@@ -21,13 +21,16 @@ Here we have a hierarchy of process related with the association type (is child 
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwHierarchyOnObjectPage/master/screen/2.jpg" alt="Drawing" style="width: 95%;"/>
 
+This node configuration need to be done for EACH view where you want to display the hierarchy
+
 <img src="https://raw.githubusercontent.com/nevakee716/cwHierarchyOnObjectPage/master/screen/3.jpg" alt="Drawing" style="width: 95%;"/>
 
-This node configuration need to be done for EACH view where you want to display the hierarchy
+Use the custom Display string to put separator between the different element of the hierarchy
 
 ### On the js code
 
 You need to add the following line with the view you want to use the hierarchy.
+Add the line to this file : \Evolve\Site\bin\webDesigner\custom\Marketplace\libs\cwHierarchyOnObjectPage\src\hierarchyOnObjectPage.js
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwHierarchyOnObjectPage/master/screen/4.jpg" alt="Drawing" style="width: 95%;"/>
 
