@@ -46,6 +46,6 @@ If an element has multiple parent, the specific will display the number of paren
 ## Cohabitation with other specific
 
 Here is a list of all the specific and the function they modified. If you have other personnal specific that use the same function, you will need to merge them in to the main.js
-
+https://docs.google.com/spreadsheets/d/19Mi3LsdQlRuTGFAZiGtLFPGcLhrScWZFTSsm-qQ_BiY/edit#gid=0
 
 
