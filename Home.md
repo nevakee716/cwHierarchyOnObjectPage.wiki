@@ -35,6 +35,8 @@ Add the line to this file : \Evolve\Site\bin\webDesigner\custom\Marketplace\libs
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwHierarchyOnObjectPage/master/screen/4.jpg" alt="Drawing" style="width: 95%;"/>
 
+Ps : this line can also be add in your main.js, if you have multiple deployments
+
 
 
 
