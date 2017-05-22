@@ -43,4 +43,9 @@ If an element has multiple parent, the specific will display the number of paren
 <img src="https://raw.githubusercontent.com/nevakee716/cwHierarchyOnObjectPage/master/screen/5.jpg" alt="Drawing" style="width: 95%;"/>
 
 
+## Cohabitation with other specific
+
+Here is a list of all the specific and the function they modified. If you have other personnal specific that use the same function, you will need to merge them in to the main.js
+
+
 
