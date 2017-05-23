@@ -10,6 +10,8 @@
 ## Description 
 Allow you to display hierarchy in an objectPage. This is a specific not a layout, but the installation procedure is the same than cpm layout. https://github.com/casewise/cpm
 
+This specific is you use Casewise as Node Deployments
+
 ## Screen Shot
 Here we have a hierarchy of process related with the association type (is child of/is parent of). With the specific we can display the hierachy in the title of the process
 
