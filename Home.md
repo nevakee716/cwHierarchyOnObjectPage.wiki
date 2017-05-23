@@ -26,7 +26,7 @@ For good naming convention, you should use BreadcrumbHierarchy {nameOfTheView}. 
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwHierarchyOnObjectPage/master/screen/3.jpg" alt="Drawing" style="width: 95%;"/>
 
-Use the custom Display string to put separator between the different element of the hierarchy
+Use the custom Display string on all layout list to put separator between the different element of the hierarchy
 
 ### On the js code
 
