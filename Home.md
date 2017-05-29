@@ -12,7 +12,7 @@ Allow you to display hierarchy in an objectPage. This is a specific not a layout
 
 
 ## Screen Shot
-Here we have a hierarchy of process related with the association type (is child of/is parent of). With the specific we can display the hierachy in the title of the process
+Here we have a hierarchy of process related with the association type (is child of/is parent of). With this specific we can display the hierachy in the title of the process
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwHierarchyOnObjectPage/master/screen/1.jpg" alt="Drawing" style="width: 95%;"/>
 
