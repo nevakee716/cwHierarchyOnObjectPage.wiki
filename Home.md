@@ -33,8 +33,8 @@ Use the custom Display string on all layout list of the BreadcrumbHierarchy node
 
 ### On the js code
 
-You need to add the following line with the view you want to use the hierarchy.
-Add the line to this file : \Evolve\Site\bin\webDesigner\custom\Marketplace\libs\cwHierarchyOnObjectPage\src\hierarchyOnObjectPage.js
+
+On this file \Evolve\Site\bin\webDesigner\custom\Marketplace\libs\cwHierarchyOnObjectPage\src\hierarchyOnObjectPage.js, add the different view where you want the hierarchy to apply.
 
 <img src="https://raw.githubusercontent.com/nevakee716/cwHierarchyOnObjectPage/master/screen/4.jpg" alt="Drawing" style="width: 95%;"/>
 
