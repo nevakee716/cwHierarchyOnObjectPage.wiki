@@ -5,6 +5,7 @@
 
 ## Patch Notes
 
+* 2.0 : Adding history feature, and list multiple element
 * 1.0 : 1st version working
 
 ## Description 
