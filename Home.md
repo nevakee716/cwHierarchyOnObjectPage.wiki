@@ -1,6 +1,6 @@
 | **Name** | **cwHierarchyOnObjectPage** | **Version** | 
 | --- | --- | --- |
-| **Updated by** | Mathias PFAUWADEL | 3.0 |
+| **Updated by** | Mathias PFAUWADEL | 4.0 |
 
 
 ## Patch Notes
